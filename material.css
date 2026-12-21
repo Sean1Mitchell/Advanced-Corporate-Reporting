@@ -201,7 +201,7 @@ header {
     }
 
     .content {
-        margin-top: 40px;
+        margin-top: 70px;
     }
 
     header {
@@ -215,7 +215,7 @@ header {
 
     .presentation-box {
         max-width: 320px;
-        height: 450px;
+        height: 500px;
         padding: 20px;
     }
 
