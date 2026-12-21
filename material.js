@@ -4,27 +4,48 @@ const LECTURES = [
     subtitle: "Lecture 1: The Challenges in Corporate Reporting",
     parts: [
       {
-        title: "1.1 The Expectation in Reporting",
+        title: "The Expectation in Reporting",
         content: `
-          <p>Paste your 1.1 content here</p>
+          <p><strong>Introduction</strong></p>
+          <p>Companies are legally required to provide accounts depicting a "true and fair view" of their financial position and performance, 
+          per financial year, as to allow external users to make informed economic decisions.</p>
+          <p>Reporting is important for: Showing shareholders how management utilise the resources entrusted to them. Helping stock markets 
+          price share prices accurately and efficiently. Give management a benchmark for evaluating performance and planning ahead. And they 
+          are utilised by banks and other lenders to assess creditworthiness and risk.</p>
+          <p>The report is made in such a manner than benefits the intended uses the most and acts as accountability:</p>
+          <ul>
+            <li><strong>Shareholders & Other Investors:</strong> Is our investment safe? Is the company growing? Can they pay dividends?</li>
+            <li><strong>Banks & Suppliers:</strong> Is the company generating sufficient cash flow to meet its obligations with us?</li>
+            <li><strong>Employees</strong> Can they ensure my job security? Pay my wages? Fund my pension? Train me further?</li>
+            <li><strong>Government (Tax & Regulation):</strong> Are they adhering to regulations? Are their corporation tax figures right?</li>
+            <li><strong>Custoers & Public:</strong> Are they providing accurate information about their environmental and social impact?</li>
+          </ul>
+          <p>Company Law itself has established a four-step annual cycle of accountability:</p>
+          <ul>
+            <li>The directors are legally responsible for preparing the accounts.</li>
+            <li>An independent external auditor verifies the accounts for material misstatements.</li>
+            <li>The accounts are filed with Companies House, sent to shareholders, and published publicly.</li>
+            <li>If unhappy, shareholders can, at the AGM, exercise sanctions on executive remunerations and re-election.</li>
+          </ul>
         `
       },
       {
-        title: "1.2 The Problem in Reporting",
+        title: "The Problem in Reporting",
         content: `
-          <p>Paste your 1.2 content here</p>
+          <p><strong>Introduction</strong></p>
+          <p></p>
         `
       },
       {
-        title: "1.3 Historical Reporting Scandals",
+        title: "Historical Reporting Scandals",
         content: `
-          <p>Paste your 1.3 content here</p>
+          <p></p>
         `
       },
       {
-        title: "1.4 The Mitigation",
+        title: "The Mitigation",
         content: `
-          <p>Paste your 1.4 content here</p>
+          <p></p>
         `
       }
     ]
