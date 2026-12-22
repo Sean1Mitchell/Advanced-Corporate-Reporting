@@ -189,13 +189,6 @@ header {
 }
 
 @media (max-width: 480px) {
-    :root {
-    --heading1-font-size: 14px;
-    --heading2-font-size: 14px;
-    --paragraph-font-size: 13px;
-    --list-font-size: 13px;
-    }
-
     html {
         scroll-behavior: smooth;
     }
@@ -206,11 +199,11 @@ header {
 
     header {
         margin-top: 15px;
-        font-size: 14px;
+        font-size: 16px;
     }
 
     header h1 {
-        font-size: 14px;
+        font-size: 16px;
     }
 
     .presentation-box {
@@ -220,7 +213,7 @@ header {
     }
 
     #presentation-title {
-        font-size: var(--heading2-font-size);
+        font-size: 16px;
     }
 
     .previous-next-part-btn {

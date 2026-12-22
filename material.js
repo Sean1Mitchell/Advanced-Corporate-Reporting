@@ -33,6 +33,9 @@ const LECTURES = [
         title: "The Problem in Reporting",
         content: `
           <p><strong>Introduction</strong></p>
+          <p>The separation of ownership between shareholders and management means shareholders are unware of the day-to-day operations - known as 
+          "information asymmetry". This gap in infromation access opens up management to the "moral hazard" of acting out of self-interest as opposed 
+          to the corpoeate objectives set my shareholders.</p>
           <p></p>
         `
       },
