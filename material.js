@@ -12,20 +12,20 @@ const LECTURES = [
           <p>Reporting is important for: Showing shareholders how management utilise the resources entrusted to them. Helping stock markets 
           price share prices accurately and efficiently. Give management a benchmark for evaluating performance and planning ahead. And they 
           are utilised by banks and other lenders to assess creditworthiness and risk.</p>
-          <p>The report is made in such a manner than benefits the intended uses the most and acts as accountability:</p>
+          <p>The report is made in such a manner than benefits the intended users the most and acts as accountability:</p>
           <ul>
             <li><strong>Shareholders & Other Investors:</strong> Is our investment safe? Is the company growing? Can they pay dividends?</li>
             <li><strong>Banks & Suppliers:</strong> Is the company generating sufficient cash flow to meet its obligations with us?</li>
             <li><strong>Employees</strong> Can they ensure my job security? Pay my wages? Fund my pension? Train me further?</li>
             <li><strong>Government (Tax & Regulation):</strong> Are they adhering to regulations? Are their corporation tax figures right?</li>
-            <li><strong>Custoers & Public:</strong> Are they providing accurate information about their environmental and social impact?</li>
+            <li><strong>Customers & Public:</strong> Are they providing accurate information about their environmental and social impact?</li>
           </ul>
           <p>Company Law itself has established a four-step annual cycle of accountability:</p>
           <ul>
-            <li>The directors are legally responsible for preparing the accounts.</li>
-            <li>An independent external auditor verifies the accounts for material misstatements.</li>
-            <li>The accounts are filed with Companies House, sent to shareholders, and published publicly.</li>
-            <li>If unhappy, shareholders can, at the AGM, exercise sanctions on executive remunerations and re-election.</li>
+            <li><strong>Information Production:</strong> The directors are legally responsible for preparing the accounts.</li>
+            <li><strong>External Auditor:</strong> An independent external auditor verifies the accounts for material misstatements.</li>
+            <li><strong>Publication:</strong> The accounts are filed with Companies House, sent to shareholders, and published publicly.</li>
+            <li><strong>Sanctions:</strong> If unhappy, shareholders can, at the AGM, exercise sanctions on executive remunerations and re-election.</li>
           </ul>
         `
       },
@@ -35,8 +35,14 @@ const LECTURES = [
           <p><strong>Introduction</strong></p>
           <p>The separation of ownership between shareholders and management means shareholders are unware of the day-to-day operations - known as 
           "information asymmetry". This gap in infromation access opens up management to the "moral hazard" of acting out of self-interest as opposed 
-          to the corpoeate objectives set my shareholders.</p>
-          <p></p>
+          to the corpoeate objectives set my shareholders, such as chasing short-term bonuses, protecting their job, and building prestige.</p>
+          <p>When management enact the moral hazard, they may prioritise concealing their misdeeds as opposed to owning up to them, and they do 
+          this in two ways:</p>
+          <ul>
+            <li><strong>Expoiting Flexibility:</strong> Manipulating accounting figures by taking advantage of loopholes in rules and choice of 
+            recognition, measurement, and disclosure.</li>
+            <li><strong>Structuring Transactions:</strong> .</li>
+          </ul>
         `
       },
       {
