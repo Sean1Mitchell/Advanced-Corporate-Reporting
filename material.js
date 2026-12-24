@@ -34,14 +34,43 @@ const LECTURES = [
         content: `
           <p><strong>Introduction</strong></p>
           <p>The separation of ownership between shareholders and management means shareholders are unware of the day-to-day operations - known as 
-          "information asymmetry". This gap in infromation access opens up management to the "moral hazard" of acting out of self-interest as opposed 
+          "information asymmetry".</p>
+          <p>This gap in infromation access opens up management to the "moral hazard" of acting out of self-interest as opposed 
           to the corpoeate objectives set my shareholders, such as chasing short-term bonuses, protecting their job, and building prestige.</p>
           <p>When management enact the moral hazard, they may prioritise concealing their misdeeds as opposed to owning up to them, and they do 
           this in two ways:</p>
           <ul>
             <li><strong>Expoiting Flexibility:</strong> Manipulating accounting figures by taking advantage of loopholes in rules and choice of 
             recognition, measurement, and disclosure.</li>
-            <li><strong>Structuring Transactions:</strong> .</li>
+            <li><strong>Structuring Transactions:</strong> Designing deals specifically to produce desired accounting outcomes, rather than the 
+            transactions being reported neutrally and consistently.</li>
+          </ul>
+          <p>There are five ways to manipulate accounting figures:</p>
+          <ul>
+            <li><strong>Choice of Accounting Method:</strong> Where standards allow two different treatments - i.e., historical cost vs revaluation 
+            for property, or partial vs full goodwill. They pick whichever produces the best looking profit/gearing ratio.</li>
+            <li><strong>Subjective Judgement & Estimates:</strong> Where no exact numbers exist - i.e., guessing useful life of assets, future 
+            cash flows for goodwill impairments, or future restructuring/warranty provisions.</li>
+            <li><strong>Artifical Transactions:</strong> Creating complex and unnatural deals to alter balance sheet figures or shift profits 
+            between years - i.e., such as setting up a quasi subsidiary or sale and leaseback arrangements to move debt off balance.</li>
+            <li><strong>Timing of Genuine Transactions:</strong> Delaying or accelerating real transactions at year-end - i.e., rushing shipments 
+            on 30 December to count as this years revenue instead of next or repairs on 1 January to count as expenses next year instead of this.</li>
+            <li><strong>Classification of Expenses:</strong> Misclassifying items - i.e., day-to-day expenses as long-term capital assets or debt 
+            obligations as equity.</li>
+          </ul>
+          <p>These are usually done in six ways</p>
+          <ul>
+            <li><strong>Valuation of Assets, Revaluations, and Depreciation:</strong> Choosing between cost and revaluation, or stretching useful life 
+            of assets to lower annual depreciation expenses.</li>
+            <li><strong>Goodwill & Branding:</strong> Avoiding impairment write-downs on purchased goodwill through optimistic cash flow forecasts, 
+            or improperly capitalising internal intangible costs.</li>
+            <li><strong>Off-Balance Sheet Finance:</strong> Structuring leases or borrowing arrangements so liabilities stay off the Statement of 
+            Financial Position.</li>
+            <li><strong>Quasi Subsidiaries:</strong> Using shell entities (special purpose entities) to hide group debt and losses.</li>
+            <li><strong>Provisions & Contingent Liabilities:</strong> Creating exaggerated provisions in boom years to release in bad years or hiding 
+            probable lawsuits in footnotes.</li>
+            <li><strong>Foreign Currency Translation:</strong> Cherry picking exchange rates and routing currency gains/losses between the income 
+            statement and reserves.</li>
           </ul>
         `
       },
